@@ -1,0 +1,9 @@
+customtkinter>=5.2.0
+tls-client>=0.2.0
+websockets>=11.0
+typing-extensions>=4.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+selenium>=4.15.0
+Pillow>=10.0.0
+
